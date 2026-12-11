@@ -151,6 +151,10 @@ notes/
 - Support multiple providers or model variants (e.g., OpenAI, Gemini).
 - Add streaming responses to the `/orchestrate` endpoint.
 
+## Security
+
+To report a vulnerability, see [SECURITY.md](SECURITY.md). Please do not open a public issue for it.
+
 ## License
 
 [MIT](LICENSE)
